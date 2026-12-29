@@ -130,6 +130,3 @@ main{padding:25px 34px 0;max-width:1360px}.welcome-line{display:flex;justify-con
 body.motion-off *,body.motion-off *:before,body.motion-off *:after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media print{body.print-ready .toast{display:none!important}}
-
-/* Efficient manual review additions; no change to existing motion design. */
-#objects .row[hidden]{display:none!important}.review-tools{display:flex;gap:7px;flex-wrap:wrap;justify-content:flex-end}.priority-option{display:flex;align-items:center;gap:7px;font-size:.78rem;margin:.5rem 0 .65rem;color:var(--muted,#617367)}.priority-option input{width:1rem;height:1rem;accent-color:#186b48}.shortcuts{line-height:1.9;margin:.35rem 0}.shortcuts kbd{font-family:inherit;background:#eef3ef;border:1px solid #cbd8ce;border-radius:4px;padding:1px 4px;color:#28533a;font-size:.73rem}#reviewTiming,.capture-guidance{color:#456650;line-height:1.45}.capture-guidance{padding:8px 10px;border-left:3px solid #8fb49a;background:#edf3ee;border-radius:4px}.class-heading{gap:7px;flex-wrap:wrap}@media(max-width:600px){.shortcuts{display:none}.review-tools button{min-height:44px}.priority-option{font-size:.84rem;min-height:44px}}
